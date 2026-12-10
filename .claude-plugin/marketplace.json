@@ -1,0 +1,14 @@
+{
+  "name": "mingu",
+  "description": "진밍구가 나눠 주는 Claude 테마",
+  "owner": {
+    "name": "진밍구 (@jin_minggu_ai)"
+  },
+  "plugins": [
+    {
+      "name": "mingu-themes",
+      "source": "./",
+      "description": "Claude 컴퓨터 앱 채팅창 뒤에 까는 밍구 테마 3가지"
+    }
+  ]
+}
